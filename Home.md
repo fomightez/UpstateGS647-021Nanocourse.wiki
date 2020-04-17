@@ -1,3 +1,3 @@
-Welcome to the wiki for Upstate Medical' GS647-021 Nanocourse: Structuring against Coronavirus.
+Welcome to the wiki for Upstate Medical's **GS647-021 Nanocourse: Structuring against Coronavirus**.
 
 Please use the Navigation box on the right to move to the different pages in the wiki.
